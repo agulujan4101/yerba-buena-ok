@@ -1,0 +1,384 @@
+{
+  "brand": {
+    "name": "Yerba Buena OK",
+    "subtitle": "YERBA MATE · SALTA",
+    "slogan": "Lo bueno de nuestra tierra",
+    "logo": "img/logo.webp"
+  },
+  "contact": {
+    "whatsapp": "5493874413744",
+    "whatsappVisible": "+54 9 387 441-3744",
+    "instagram": "https://www.instagram.com/yerbabuena_ok/",
+    "city": "Salta Capital, Argentina"
+  },
+  "seo": {
+    "title": "Yerba Buena OK — Catálogo de yerbas"
+  },
+  "menu": {
+    "catalog": "Catálogo",
+    "about": "Nosotros",
+    "howToOrder": "Cómo pedir",
+    "myOrder": "Mi pedido"
+  },
+  "hero": {
+    "eyebrow": "Lo bueno de nuestra tierra",
+    "title": "Las yerbas de siempre,",
+    "highlight": "elegidas",
+    "titleEnd": "para tu mate.",
+    "text": "Uruguayas, brasileñas y paraguayas: tradicionales, suaves y saborizadas. Elegí la tuya y consultanos por WhatsApp.",
+    "catalogButton": "Ver catálogo",
+    "inquiryButton": "Hacer una consulta",
+    "image": "img/banner-navidad.webp",
+    "imageAlt": "Esfera navideña con la mascota de Yerba Buena OK",
+    "shape": "libre",
+    "statProducts": "yerbas en catálogo",
+    "statBrands": "marcas originales",
+    "statSizesValue": "500 g · 1 kg",
+    "statSizes": "presentaciones"
+  },
+  "benefits": [
+    {
+      "title": "Marcas originales",
+      "text": "Paquetes cerrados de fábrica"
+    },
+    {
+      "title": "Envíos y retiro en Salta",
+      "text": "Coordinamos por WhatsApp"
+    },
+    {
+      "title": "Atención directa",
+      "text": "Te asesora Miqueas en persona"
+    }
+  ],
+  "catalog": {
+    "eyebrow": "Catálogo",
+    "title": "Encontrá tu yerba",
+    "showing": "Mostrando",
+    "unit": "yerbas ·",
+    "filters": [
+      {
+        "id": "todas",
+        "name": "Todas"
+      },
+      {
+        "id": "tradicional",
+        "name": "Tradicionales"
+      },
+      {
+        "id": "suave",
+        "name": "Suaves"
+      },
+      {
+        "id": "compuesta",
+        "name": "Compuestas y saborizadas"
+      }
+    ],
+    "priceLabel": "Precio",
+    "priceText": "Consultar",
+    "delivery": "Entrega rápida",
+    "addButton": "Agregar al pedido",
+    "viewLarge": "Ver en grande",
+    "viewOrder": "Ver pedido",
+    "intensity": "Intensidad",
+    "added": "Agregaste"
+  },
+  "products": [
+    {
+      "id": "canarias-original",
+      "brand": "Canarias",
+      "name": "Sabor original",
+      "description": "La clásica de siempre en su paquete nuevo. Molienda fina, sin palo y sabor intenso.",
+      "intensity": 5,
+      "categories": [
+        "tradicional"
+      ],
+      "tag": "La clásica",
+      "weight": "1 kg",
+      "price": "",
+      "photo": "img/canarias-original.webp"
+    },
+    {
+      "id": "canarias-500",
+      "brand": "Canarias",
+      "name": "Sabor tradicional",
+      "description": "La misma Canarias en paquete de medio kilo, ideal para probarla.",
+      "intensity": 5,
+      "categories": [
+        "tradicional"
+      ],
+      "tag": "",
+      "weight": "500 g",
+      "price": "",
+      "photo": "img/canarias-500.webp"
+    },
+    {
+      "id": "reiverde",
+      "brand": "Reiverde",
+      "name": "Premium",
+      "description": "Molienda uruguaya, estacionada mínimo 24 meses y secada en cinta de barbacuá. Sin gluten.",
+      "intensity": 4,
+      "categories": [
+        "tradicional"
+      ],
+      "tag": "Premium",
+      "weight": "1 kg",
+      "price": "",
+      "photo": "img/reiverde.webp"
+    },
+    {
+      "id": "baldo",
+      "brand": "Baldo",
+      "name": "Yerba mate",
+      "description": "De reservas naturales del Brasil. Molienda fina y sabor fuerte.",
+      "intensity": 4,
+      "categories": [
+        "tradicional"
+      ],
+      "tag": "",
+      "weight": "1 kg",
+      "price": "",
+      "photo": "img/baldo.webp"
+    },
+    {
+      "id": "canarias-suave",
+      "brand": "Canarias",
+      "name": "Sabor suave",
+      "description": "Toda la Canarias con un sabor más amable, para matear todo el día.",
+      "intensity": 3,
+      "categories": [
+        "suave"
+      ],
+      "tag": "",
+      "weight": "1 kg",
+      "price": "",
+      "photo": "img/canarias-suave.webp"
+    },
+    {
+      "id": "pindare",
+      "brand": "Pindaré",
+      "name": "Sabor suave",
+      "description": "Padrón uruguayo y cero acidez. Suave, parejo y rendidor.",
+      "intensity": 2,
+      "categories": [
+        "suave"
+      ],
+      "tag": "Padrón uruguayo",
+      "weight": "1 kg",
+      "price": "",
+      "photo": "img/pindare.webp"
+    },
+    {
+      "id": "canarias-serena",
+      "brand": "Canarias",
+      "name": "Serena",
+      "description": "Compuesta con hierbas: la Canarias de siempre, más suave y perfumada.",
+      "intensity": 3,
+      "categories": [
+        "compuesta"
+      ],
+      "tag": "",
+      "weight": "1 kg",
+      "price": "",
+      "photo": "img/canarias-serena.webp"
+    },
+    {
+      "id": "canarias-tvj",
+      "brand": "Canarias",
+      "name": "Té verde y jengibre",
+      "description": "Compuesta con hierbas, con té verde y un toque de jengibre.",
+      "intensity": 3,
+      "categories": [
+        "compuesta"
+      ],
+      "tag": "",
+      "weight": "1 kg",
+      "price": "",
+      "photo": "img/canarias-tvj.webp"
+    },
+    {
+      "id": "kurupi-boldo",
+      "brand": "Kurupí",
+      "name": "Menta y boldo",
+      "description": "Compuesta con hierbas, fresca y digestiva. Industria paraguaya.",
+      "intensity": 3,
+      "categories": [
+        "compuesta"
+      ],
+      "tag": "Paraguaya",
+      "weight": "500 g",
+      "price": "",
+      "photo": "img/kurupi-boldo.webp"
+    },
+    {
+      "id": "kurupi-limon",
+      "brand": "Kurupí",
+      "name": "Menta y limón",
+      "description": "Compuesta con menta y aroma a limón. Bien refrescante.",
+      "intensity": 3,
+      "categories": [
+        "compuesta"
+      ],
+      "tag": "",
+      "weight": "500 g",
+      "price": "",
+      "photo": "img/kurupi-limon.webp"
+    },
+    {
+      "id": "kurupi-terere",
+      "brand": "Kurupí",
+      "name": "Tereré Mega Menta",
+      "description": "Pensada para el tereré: menta intensa para tomar bien frío.",
+      "intensity": 3,
+      "categories": [
+        "compuesta"
+      ],
+      "tag": "Para tereré",
+      "weight": "500 g",
+      "price": "",
+      "photo": "img/kurupi-terere.webp"
+    },
+    {
+      "id": "sara",
+      "brand": "Sara",
+      "name": "Coco",
+      "description": "Saborizada con coco y sin gluten. Edición limitada.",
+      "intensity": 2,
+      "categories": [
+        "compuesta",
+        "suave"
+      ],
+      "tag": "Edición limitada",
+      "weight": "500 g",
+      "price": "",
+      "photo": "img/sara.webp"
+    }
+  ],
+  "location": {
+    "eyebrow": "Dónde estamos",
+    "title": "Salta Capital,",
+    "highlight": "entrega rápida",
+    "titleEnd": "en zona centro.",
+    "text": "Pedís por WhatsApp y coordinamos la entrega en el día. Si estás fuera del centro, consultanos y vemos cómo llegar.",
+    "points": [
+      "Pedido por WhatsApp en minutos",
+      "Envío rápido en zona centro",
+      "Retiro a coordinar"
+    ],
+    "province": "Provincia de Salta",
+    "city": "Salta Capital"
+  },
+  "shipping": {
+    "cardFrom": "Despachamos desde",
+    "cardRoute": "Salta → todo el país",
+    "eyebrow": "Envíos",
+    "title": "Envíos a",
+    "highlight": "todo el país.",
+    "text": "¿No estás en Salta? Igual te llega. Armá tu pedido, mandalo por WhatsApp y te pasamos el costo de envío según tu ciudad.",
+    "points": [
+      "Armás el pedido desde la página",
+      "Te cotizamos el envío a tu ciudad",
+      "Lo despachamos desde Salta"
+    ]
+  },
+  "about": {
+    "card": "Atención personal",
+    "cardText": "Te responde Miqueas",
+    "name": "Miqueas Castelli",
+    "role": "Fundador · Salta",
+    "eyebrow": "Sobre nosotros",
+    "title": "Detrás de cada mate,",
+    "highlight": "una persona.",
+    "text": "Soy Miqueas Castelli y Yerba Buena OK nació en Salta de algo simple: las ganas de compartir un buen mate. Cada paquete lo elijo yo y te asesoro personalmente para que encuentres la yerba que va con vos.",
+    "quote": "“El mate se comparte. Por eso quiero que el tuyo sea bueno.”",
+    "factProducts": "yerbas",
+    "factBrands": "marcas",
+    "factServiceValue": "1 a 1",
+    "factService": "atención",
+    "talkButton": "Hablá conmigo",
+    "instagramButton": "Seguinos en Instagram",
+    "photo": "img/nosotros-v.webp",
+    "photoAlt": "Miqueas Castelli tomando mate frente a los estantes con las yerbas"
+  },
+  "comments": {
+    "eyebrow": "Comentarios",
+    "title": "Tu opinión",
+    "highlight": "nos importa.",
+    "titleWithComments": "Lo que dicen",
+    "highlightWithComments": "los materos.",
+    "ctaTitle": "¿Ya probaste tu yerba?",
+    "ctaHighlight": "Contanos qué tal.",
+    "ctaText": "Tu comentario ayuda a otros a elegir. Mandalo por WhatsApp o dejalo en Instagram y lo sumamos acá.",
+    "commentButton": "Dejar mi comentario",
+    "instagramButton": "Comentar en Instagram",
+    "list": []
+  },
+  "brandsTitle": "Marcas que trabajamos",
+  "steps": {
+    "eyebrow": "Cómo pedir",
+    "title": "Tres pasos y a matear",
+    "list": [
+      {
+        "title": "Elegí tu yerba",
+        "text": "Usá los filtros y tocá la foto para verla en grande."
+      },
+      {
+        "title": "Armá tu pedido",
+        "text": "Agregá tus yerbas y mandá el pedido por WhatsApp con un solo toque."
+      },
+      {
+        "title": "Coordinamos la entrega",
+        "text": "Te confirmamos precio, stock y si preferís envío o retiro."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿No sabés cuál elegir?",
+    "text": "Contanos cómo te gusta el mate y te recomendamos la ideal.",
+    "button": "Escribinos"
+  },
+  "footer": {
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "copyright": "© 2026 Yerba Buena OK. Todos los derechos reservados.",
+    "credit": "Diseño y desarrollo por",
+    "author": "agulujandev"
+  },
+  "actionBar": {
+    "order": "Hacer un pedido por WhatsApp",
+    "viewOrder": "Ver mi pedido"
+  },
+  "cart": {
+    "brand": "Yerba Buena OK",
+    "title": "Tu pedido",
+    "name": "Tu nombre",
+    "namePlaceholder": "¿Cómo te llamás?",
+    "delivery": "Entrega",
+    "shipping": "Envío",
+    "pickup": "Retiro",
+    "note": "Nota (opcional)",
+    "notePlaceholder": "Dirección, horario, consultas…",
+    "total": "Total",
+    "package": "paquete",
+    "packages": "paquetes",
+    "send": "Enviar pedido por WhatsApp",
+    "clear": "Vaciar pedido",
+    "emptyTitle": "Tu pedido está vacío",
+    "emptyText": "Agregá yerbas del catálogo y mandalo por WhatsApp.",
+    "viewCatalog": "Ver catálogo"
+  },
+  "messages": {
+    "general": "Hola Miqueas! Quiero hacer una consulta sobre las yerbas de Yerba Buena OK",
+    "order": "Hola Miqueas! Quiero hacer un pedido de yerba",
+    "productInquiry": "Hola Miqueas! Quiero consultar por la yerba {brand} {name}. ¿Tenés stock y qué precio tiene?",
+    "recommendation": "Hola Miqueas! No sé qué yerba elegir, ¿me recomendás una?",
+    "comment": "Hola Miqueas! Te dejo mi comentario sobre la yerba que compré: ",
+    "orderIntro": "Hola Miqueas! Quiero hacer este pedido:",
+    "orderClosing": "¿Me confirmás precio y disponibilidad? Gracias!",
+    "deliveryShipping": "Envío a domicilio",
+    "deliveryPickup": "Retiro",
+    "labelTotal": "Total",
+    "labelDelivery": "Entrega",
+    "labelName": "Nombre",
+    "labelNote": "Nota"
+  }
+}
