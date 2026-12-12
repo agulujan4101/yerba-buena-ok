@@ -11,6 +11,8 @@
 <meta property="og:title" content="Yerba Buena OK — Catálogo de yerbas">
 <meta property="og:description" content="Lo bueno de nuestra tierra. Catálogo de yerbas y pedidos por WhatsApp desde Salta Capital, envíos a todo el país.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://raw.githubusercontent.com">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,800;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--g:#22361F;--g2:#2F4A2A;--gd:#1A2A17;--cr:#F7F2E8;--be:#EFE8DA;--au:#C8A24A;--br:#8A5A33;--ink:#1F1B16;--mu:#5A5145;--ln:#E8DFCD}
@@ -502,9 +504,10 @@ let footVis=false;new IntersectionObserver(es=>{footVis=es[0].isIntersecting;onS
 render();
 addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
 }
-const FIX_BASE='https://raw.githubusercontent.com/agulujan4101/yerba-buena-fixture/main/';
-function withFixtureImages(D){D.brand.logo=FIX_BASE+D.brand.logo;D.hero.image=FIX_BASE+D.hero.image;D.about.photo=FIX_BASE+D.about.photo;D.products.forEach(p=>p.photo=FIX_BASE+p.photo);return D}
-fetch(FIX_BASE+'data.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(withFixtureImages).catch(()=>fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()})).catch(()=>JSON.parse(document.getElementById('fallback').textContent)).then(D=>{applyTexts(D);app(D)});
+const FIX_DATA='https://raw.githubusercontent.com/agulujan4101/yerba-buena-fixture/main/';
+const FIX_IMG='https://cdn.jsdelivr.net/gh/agulujan4101/yerba-buena-fixture@main/';
+function withFixtureImages(D){D.brand.logo=FIX_IMG+D.brand.logo;D.hero.image=FIX_IMG+D.hero.image;D.about.photo=FIX_IMG+D.about.photo;D.products.forEach(p=>p.photo=FIX_IMG+p.photo);return D}
+fetch(FIX_DATA+'data.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(withFixtureImages).catch(()=>fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()})).catch(()=>JSON.parse(document.getElementById('fallback').textContent)).then(D=>{applyTexts(D);app(D)});
 </script>
 </body>
 </html>
